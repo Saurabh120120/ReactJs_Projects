@@ -1,0 +1,30 @@
+*{
+  margin: 50px;
+  padding:0;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+  background: #111;
+  color:#000;
+}
+
+button{
+  padding: 10px 20px;
+  margin: 20px;
+  cursor: pointer;
+
+}
+
+h1{
+  padding: 20px 90px;
+  margin: 20px;
+  width: fit-content;
+  background-color:#f35050;
+  font-size: 100px;
+  border-radius: 5px;
+  margin: 20px;
+  color: aliceblue;
+  
+}

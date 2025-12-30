@@ -1,0 +1,32 @@
+*{
+  margin:0;
+  padding:0;
+  color: black;
+}
+
+body{
+  background-color: blueviolet;
+  border-radius: 50px;
+  margin:20px;
+  text-align: center;
+}
+
+.app{
+  background-color: red;
+  color: white;
+}
+
+.card{
+  background-color: blanchedalmond;
+  
+  margin: auto;
+  padding: 2rem;
+}
+
+.nav{
+  background-color: aquamarine;
+  margin: 10px;
+  padding: 5px;
+
+
+}

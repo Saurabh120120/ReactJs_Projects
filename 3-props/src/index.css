@@ -1,0 +1,52 @@
+*{
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+
+html,
+body{
+  height: 100%;
+  width: 100%;
+}
+
+body{
+  background: #111;
+}
+
+.parent{
+  padding: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  gap : 20px;
+}
+
+.first{
+  width: 300px;
+  height: 300px;
+  padding: 30px;
+  border: 2px solid white;
+  background-color: #222;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.first p{
+  margin: 20px 0px;
+}
+
+
+.first button{
+  padding: 10px 20px;
+  background-color: #fff;
+  color:#111;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+.first img{
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+}
